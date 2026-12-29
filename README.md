@@ -1,58 +1,54 @@
-### Hi I'm Homer Moncayo 👋
-I am a full-stack developer and work across the entire project lifecycle: I develop intuitive, device-responsive, and SEO-friendly interfaces; I build robust systems designed for scalability; I manage projects from start to finish; and I provide software consulting to help clients make sound technical decisions.
+# Hi, I’m Homer Moncayo 👋
 
-I’m committed to every project, pay close attention to detail, and always go the extra mile to deliver high-quality work. My self-taught background, spanning more than 7 years, has taught me to understand and solve complex problems using my own judgment.
+### Full Stack Developer · Laravel · Node.js · TypeScript
 
-[![](https://img.shields.io/badge/-Linkedin-blue?style=flat&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/homer-moncayo-96a519196/)](https://www.linkedin.com/in/homer-moncayo-96a519196/)
-[![](https://img.shields.io/badge/-Codepen-333?style=flat&logo=Codepen&logoColor=white&link=https://codepen.io/homer-moncayo/pens/public)](https://codepen.io/homer-moncayo/pens/public)
+I build web systems, APIs and business platforms, with 4 years of professional experience and 7 years of programming. I also integrate AI and automation where they bring real value.
 
-![GitHub followers](https://img.shields.io/github/followers/homer1020)
-![](https://komarev.com/ghpvc/?username=Homer1020&style=flat-square&color=blue)
+[![Website](https://img.shields.io/badge/Website-homer--developer.com-111?style=flat-square)](https://homer-developer.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square)](https://www.linkedin.com/in/homer-moncayo)
+[![CodePen](https://img.shields.io/badge/CodePen-Pens-333?style=flat-square&logo=codepen&logoColor=white)](https://codepen.io/homer-moncayo)
 
-### My Technologies 
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img
-    src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/javascript-colored.svg"
-    width="36" height="36" style="margin-right: 10px;" alt="JavaScript" /></a>
-    <a href="https://www.typescriptlang.org/" target="_blank"
-  rel="noreferrer"><img
-    src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/typescript-colored.svg"
-    width="36" height="36" style="margin-right: 10px;" alt="TypeScript" /></a>
-    <a href="https://www.php.net/" target="_blank" rel="noreferrer"><img
-    src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/php-colored.svg"
-    width="36" height="36" style="margin-right: 10px;" alt="PHP" /></a>
-    <a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img
-    src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/git-colored.svg"
-    width="36" height="36" style="margin-right: 10px;" alt="Git" /></a>
-    <a href="https://reactjs.org/" target="_blank" rel="noreferrer"><img
-    src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/react-colored.svg"
-    width="36" height="36" style="margin-right: 10px;" alt="React" /></a>
-    <a href="https://nextjs.org/docs" target="_blank" rel="noreferrer"><img
-    src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nextjs-colored.svg"
-    width="36" height="36" style="margin-right: 10px;" alt="NextJs" /></a>
-    <a href="https://developer.mozilla.org/en-US/docs/Glossary/HTML5"
-  target="_blank" rel="noreferrer"><img
-    src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/html5-colored.svg"
-    width="36" height="36" style="margin-right: 10px;" alt="HTML5" /></a>
-    <a href="https://www.w3.org/TR/CSS/#css" target="_blank"
-  rel="noreferrer"><img
-    src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/css3-colored.svg"
-    width="36" height="36" style="margin-right: 10px;" alt="CSS3" /></a>
-    <a href="https://sass-lang.com/" target="_blank" rel="noreferrer"><img
-    src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/sass-colored.svg"
-    width="36" height="36" style="margin-right: 10px;" alt="Sass" /></a>
-    <a href="https://getbootstrap.com/" target="_blank" rel="noreferrer"><img
-    src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/bootstrap-colored.svg"
-    width="36" height="36" style="margin-right: 10px;" alt="Bootstrap" /></a>
-    <a href="https://nodejs.org/en/" target="_blank" rel="noreferrer"><img
-    src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nodejs-colored.svg"
-    width="36" height="36" style="margin-right: 10px;" alt="NodeJS" /></a>
-    <a href="https://expressjs.com/" target="_blank" rel="noreferrer"><img
-    src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/express-colored.svg"
-    width="36" height="36" style="margin-right: 10px;" alt="Express" /></a>
-    <a href="https://www.postgresql.org/" target="_blank"
-  rel="noreferrer"><img
-    src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/postgresql-colored.svg"
-    width="36" height="36" style="margin-right: 10px;" alt="PostgreSQL" /></a>
-    <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"><img
-    src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mysql-colored.svg"
-    width="36" height="36" style="margin-right: 10px;" alt="MySQL" /></a>
+## What I do
+
+- **Custom business systems:** point of sale, CRM, inventory and management platforms.
+- **APIs and SaaS:** backends designed to scale.
+- **CMS and e-commerce:** WordPress and Shopify themes and features.
+- **AI and automation:** integrations that reduce repetitive work.
+
+## How I work
+
+Automated testing · Git branching and code reviews · Docker · VPS deployment · CI/CD
+
+## Tech stack
+
+**Backend**
+
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000?style=flat-square&logo=express&logoColor=white)
+
+**Frontend**
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react)
+![Next.js](https://img.shields.io/badge/Next.js-000?style=flat-square&logo=nextdotjs)
+![Sass](https://img.shields.io/badge/Sass-CC6699?style=flat-square&logo=sass&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
+
+**Data and tools**
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+## Featured project
+
+**[Inventory Control](https://github.com/Homer1020/homerinventario)**: products, stock movements, orders and suppliers, built with Laravel, MySQL and Tailwind CSS. [Live demo](https://inventario.homer-developer.com)
+
+---
+
+📫 **Have a project or an opportunity?** [Let’s talk](https://homer-developer.com/#contacto).
